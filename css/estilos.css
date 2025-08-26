@@ -1,0 +1,53 @@
+
+
+body{
+text-align: center;
+color: #333;
+}
+
+h1{
+background-color: lightblue;
+color: rgb(12, 12, 28);
+text-transform: uppercase;
+}
+
+h2{
+color: rgb(12, 76, 98);
+background-color:rgb(217, 242, 251);
+text-transform: capitalize;
+}
+
+h3{
+text-decoration-line: underline;
+text-decoration-style: wavy;
+text-decoration-color: rgb(196, 255, 128);
+color: rgb(77, 134, 153);
+}
+
+p{
+background-color:rgb(214, 246, 255);
+}
+
+em, strong{
+color:rgb(167, 244, 79);
+}
+
+#enunciado{
+color: rgb(216, 82, 138);
+text-decoration-line: underline;
+text-decoration-style: wavy;
+}
+
+#autores{
+color: rgb(216, 82, 138);
+background-color: pink;
+}
+
+#foot{
+color:rgb(207, 235, 245) ;
+background-color:rgb(77, 134, 153);
+}
+
+
+
+
